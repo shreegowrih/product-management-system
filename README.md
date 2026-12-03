@@ -170,3 +170,16 @@ Confirm the app started successfully and visit `http://localhost:8080/`.
 10. Delete a product and verify the row is removed from MySQL.
 
 Take your own screenshots of the running application and MySQL table for your lab submission.
+## Project Screenshots
+
+### Add Product
+[View Screenshot](https://github.com/shreegowrih/product-management-system/blob/main/ADD%20PRODUCT.png)
+
+### Dashboard
+[View Screenshot](https://github.com/shreegowrih/product-management-system/blob/main/DASHBOARD.png)
+
+### Delete Product
+[View Screenshot](https://github.com/shreegowrih/product-management-system/blob/main/DELETE%20PRODUCT.png)
+
+### Edit Product
+[View Screenshot](https://github.com/shreegowrih/product-management-system/blob/main/EDIT%20PRODUCT.png)
